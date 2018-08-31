@@ -4,6 +4,7 @@ Welcome to the Areca wiki!
 1. Install CentOS Linux AltArch 7.5
 2. Boot up to CentOS
 3. Install Amp OS
+***
 ```
 # wget http://den-swweb.amperecomputing.com/apmsw/builds/internal/centos/7.5/180818/amp_sw_centos_7.5-180818.tar.xz
 # tar xf amp_sw_centos_7.5-180818.tar.xz
@@ -11,11 +12,14 @@ Welcome to the Areca wiki!
 # reboot
 ```
 4. Reboot and boot up to Amp OS
+***
 5. Download Areca Source
+***
 ```
-# git clone
+# git clone https://github.com/cipherdev/areca.git
 ```
 5. Compile Areca source and install
+***
 ```
 Determine which $KERNEL_VERSION we are going to build driver for
 # ls /lib/modules
