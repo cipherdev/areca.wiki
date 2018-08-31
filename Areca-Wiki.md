@@ -1,4 +1,4 @@
-Welcome to the Areca wiki!
+### Areca wiki!
 
 ***
 1. Install CentOS Linux AltArch 7.5
