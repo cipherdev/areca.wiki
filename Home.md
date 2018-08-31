@@ -43,3 +43,4 @@ Example:
 # depmod -a 4.14.0-49.el7.centos.180818+amp.aarch64
 # reboot
 ```
+6. Check Areca Driver
