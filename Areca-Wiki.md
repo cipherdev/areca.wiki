@@ -114,3 +114,5 @@ Example:
 arcmsr                262144  1667592767
 
 ```
+#Notes:
+If you want to enable configure on kernel driver tro build module need to set CONFIG_SCSI_ARCMSR driver on drivers/scsi/arcmsr/Makefile
